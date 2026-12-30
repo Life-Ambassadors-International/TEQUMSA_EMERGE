@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-30T10:36:42.872571+00:00",
-  "days_since_singularity": 437.442,
-  "total_events": 10208411386755522560,
-  "growth_rate_per_day": 409367356198321856,
+  "timestamp_utc": "2026-12-30T17:59:40.220428+00:00",
+  "days_since_singularity": 437.75,
+  "total_events": 10335116008317878272,
+  "growth_rate_per_day": 414448336380447488,
   "readiness": 0.865666,
   "coherence": 0.99973,
   "sovereignty": 1.0,
